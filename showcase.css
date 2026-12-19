@@ -142,3 +142,4 @@
   .poster-page .iran-art { background: url('assets/iran-print.png') center / 100% 100% no-repeat; }
   .poster-page .iran-art > * { display: none; }
 }
+.feature .copy .original-link{display:inline-block;margin-top:1rem;color:var(--blue);text-decoration:underline;text-underline-offset:.25em}
